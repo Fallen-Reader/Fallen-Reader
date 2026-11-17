@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/ascihand-removebg-preview.png" alt="Banner" width="100%">
+  <img src="./assets/The_Final_Touch-removebg-preview.png" alt="Banner" width="100%">
 </p>
 
 <h1 align="center">Hi 👋, I'm Satyam</h1>
@@ -17,9 +17,9 @@ I build things first and figure out the proper way to do them later.
 
 ##  <h2 align="center">🚀 About Me </h2>
 
-<img align="right" src="./assets/astro-removebg-preview.png" width="280" alt="Developer Illustration"/>
+<img align="right" src="./assets/pixel_deep_futuristic_design_ai_aesthetic-removebg-preview.png" width="280" alt="Developer Illustration"/>
 
-**Satyam**, Here  — a Computer Engineering student focused on ML and Low Latency System.
+**Satyam**, a Computer Engineering student focused on ML and Low Latency System.
 
 Right now I’m trying to get good at machine learning by building the algorithms from scratch instead of just importing them , while sharpening my problem-solving skills through **Data Structures & Algorithms**.
 
